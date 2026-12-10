@@ -1,0 +1,957 @@
+downtime_id,event_date,month_num,month_name,section,shift,equipment_id,equipment_type,downtime_category,downtime_reason,downtime_hours,is_unplanned
+1,2025-01-01,1,Jan,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Transformer Trip,4.28,1
+2,2025-01-01,1,Jan,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Power Failure,Transformer Trip,1.92,1
+3,2025-01-02,1,Jan,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,3.41,1
+4,2025-01-02,1,Jan,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Transformer Trip,4.83,1
+5,2025-01-03,1,Jan,Pit South,Shift A,EQ-EXC-02,Excavator,Weather Delay,Lightning Safety Halt,5.59,1
+6,2025-01-03,1,Jan,Pit North,Shift C,EQ-DMP-01,Dump Truck,Operational Delay,Material Stockpile Wait,2.39,1
+7,2025-01-03,1,Jan,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Grid Substation Trip,2.74,1
+8,2025-01-04,1,Jan,Pit North,Shift A,EQ-DMP-01,Dump Truck,Power Failure,Voltage Fluctuation Stop,3.94,1
+9,2025-01-04,1,Jan,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,1.97,0
+10,2025-01-05,1,Jan,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,2.44,0
+11,2025-01-05,1,Jan,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,3.38,1
+12,2025-01-06,1,Jan,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Lightning Safety Halt,2.3,1
+13,2025-01-06,1,Jan,Pit South,Shift A,EQ-EXC-02,Excavator,Scheduled Maintenance,Preventive Lubrication,2.35,0
+14,2025-01-07,1,Jan,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Gearbox Bearing Failure,3.38,1
+15,2025-01-07,1,Jan,Pit South,Shift C,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,2.97,0
+16,2025-01-07,1,Jan,Pit South,Shift C,EQ-EXC-02,Excavator,Power Failure,Grid Substation Trip,2.34,1
+17,2025-01-08,1,Jan,Pit South,Shift B,EQ-DMP-02,Dump Truck,Power Failure,Grid Substation Trip,4.17,1
+18,2025-01-08,1,Jan,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Power Failure,Feeder Cable Fault,4.77,1
+19,2025-01-09,1,Jan,Pit North,Shift B,EQ-DMP-01,Dump Truck,Power Failure,Transformer Trip,3.59,1
+20,2025-01-09,1,Jan,Pit North,Shift B,EQ-EXC-01,Excavator,Scheduled Maintenance,Belt Tension Inspection,2.13,0
+21,2025-01-09,1,Jan,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,1.22,1
+22,2025-01-10,1,Jan,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,2.53,1
+23,2025-01-10,1,Jan,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Lightning Safety Halt,2.58,1
+24,2025-01-11,1,Jan,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Weather Delay,Heavy Rain Haul Stop,1.23,1
+25,2025-01-11,1,Jan,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Feeder Cable Fault,4.1,1
+26,2025-01-12,1,Jan,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Grid Substation Trip,4.63,1
+27,2025-01-12,1,Jan,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Hydraulic Hose Rupture,4.11,1
+28,2025-01-12,1,Jan,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Scheduled Filter Change,3.73,0
+29,2025-01-13,1,Jan,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Pit Waterlogging,2.98,1
+30,2025-01-13,1,Jan,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Belt Tension Inspection,2.19,0
+31,2025-01-14,1,Jan,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Hydraulic Hose Rupture,3.92,1
+32,2025-01-14,1,Jan,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Heavy Rain Haul Stop,2.51,1
+33,2025-01-15,1,Jan,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Heavy Rain Haul Stop,3.17,1
+34,2025-01-15,1,Jan,Pit North,Shift A,EQ-EXC-01,Excavator,Power Failure,Feeder Cable Fault,2.24,1
+35,2025-01-16,1,Jan,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,1.92,1
+36,2025-01-16,1,Jan,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,2.2,0
+37,2025-01-16,1,Jan,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Engine Overheating,5.53,1
+38,2025-01-17,1,Jan,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,1.25,1
+39,2025-01-17,1,Jan,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Belt Tension Inspection,0.55,0
+40,2025-01-17,1,Jan,Pit South,Shift B,EQ-EXC-02,Excavator,Scheduled Maintenance,Belt Tension Inspection,2.73,0
+41,2025-01-18,1,Jan,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Weather Delay,Pit Waterlogging,2.49,1
+42,2025-01-18,1,Jan,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Feeder Cable Fault,2.13,1
+43,2025-01-19,1,Jan,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Power Failure,Transformer Trip,2.79,1
+44,2025-01-19,1,Jan,Pit North,Shift A,EQ-DMP-01,Dump Truck,Power Failure,Grid Substation Trip,3.06,1
+45,2025-01-19,1,Jan,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Engine Overheating,0.5,1
+46,2025-01-20,1,Jan,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,1.35,0
+47,2025-01-20,1,Jan,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Transformer Trip,3.64,1
+48,2025-01-21,1,Jan,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,0.53,1
+49,2025-01-21,1,Jan,Pit North,Shift A,EQ-EXC-01,Excavator,Mechanical Breakdown,Crusher Liner Jam,4.48,1
+50,2025-01-22,1,Jan,Pit North,Shift A,EQ-EXC-01,Excavator,Power Failure,Grid Substation Trip,3.61,1
+51,2025-01-22,1,Jan,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Operational Delay,Material Stockpile Wait,1.27,1
+52,2025-01-22,1,Jan,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Engine Overheating,1.74,1
+53,2025-01-23,1,Jan,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,3.41,0
+54,2025-01-23,1,Jan,Pit North,Shift C,EQ-EXC-01,Excavator,Power Failure,Voltage Fluctuation Stop,1.29,1
+55,2025-01-24,1,Jan,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Crusher Liner Jam,3.29,1
+56,2025-01-24,1,Jan,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Pit Waterlogging,1.41,1
+57,2025-01-25,1,Jan,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Preventive Lubrication,3.46,0
+58,2025-01-25,1,Jan,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Power Failure,Feeder Cable Fault,3.43,1
+59,2025-01-26,1,Jan,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,5.62,1
+60,2025-01-26,1,Jan,Pit South,Shift B,EQ-EXC-02,Excavator,Operational Delay,Haul Road Congestion,0.5,1
+61,2025-01-26,1,Jan,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,2.54,1
+62,2025-01-27,1,Jan,Pit North,Shift A,EQ-EXC-01,Excavator,Mechanical Breakdown,Crusher Liner Jam,3.05,1
+63,2025-01-27,1,Jan,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,2.9,1
+64,2025-01-28,1,Jan,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,2.57,1
+65,2025-01-28,1,Jan,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Power Failure,Feeder Cable Fault,4.88,1
+66,2025-01-29,1,Jan,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Power Failure,Voltage Fluctuation Stop,4.46,1
+67,2025-01-29,1,Jan,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Operational Delay,Material Stockpile Wait,0.84,1
+68,2025-01-30,1,Jan,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Power Failure,Transformer Trip,4.48,1
+69,2025-01-30,1,Jan,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Safety Audit Stop,0.64,0
+70,2025-01-30,1,Jan,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,1.74,0
+71,2025-01-31,1,Jan,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Operational Delay,Haul Road Congestion,1.88,1
+72,2025-01-31,1,Jan,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Operational Delay,Shift Handover Delay,0.56,1
+73,2025-02-01,2,Feb,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Heavy Rain Haul Stop,1.77,1
+74,2025-02-01,2,Feb,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,1.25,0
+75,2025-02-01,2,Feb,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,2.81,1
+76,2025-02-02,2,Feb,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Operational Delay,Material Stockpile Wait,2.16,1
+77,2025-02-02,2,Feb,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Engine Overheating,5.15,1
+78,2025-02-02,2,Feb,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,2.1,1
+79,2025-02-03,2,Feb,Pit South,Shift C,EQ-EXC-02,Excavator,Power Failure,Feeder Cable Fault,1.95,1
+80,2025-02-03,2,Feb,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,2.42,1
+81,2025-02-03,2,Feb,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Safety Audit Stop,1.27,0
+82,2025-02-04,2,Feb,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.43,0
+83,2025-02-04,2,Feb,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Lightning Safety Halt,4.11,1
+84,2025-02-04,2,Feb,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Gearbox Bearing Failure,1.06,1
+85,2025-02-05,2,Feb,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,6.88,1
+86,2025-02-05,2,Feb,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Operational Delay,Haul Road Congestion,1.74,1
+87,2025-02-05,2,Feb,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Heavy Rain Haul Stop,2.25,1
+88,2025-02-06,2,Feb,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Preventive Lubrication,1.84,0
+89,2025-02-06,2,Feb,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,1.58,1
+90,2025-02-06,2,Feb,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Gearbox Bearing Failure,6.05,1
+91,2025-02-07,2,Feb,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Operational Delay,Haul Road Congestion,1.96,1
+92,2025-02-07,2,Feb,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Operational Delay,Shift Handover Delay,2.15,1
+93,2025-02-08,2,Feb,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Power Failure,Grid Substation Trip,3.83,1
+94,2025-02-08,2,Feb,Pit South,Shift C,EQ-EXC-02,Excavator,Power Failure,Transformer Trip,4.37,1
+95,2025-02-09,2,Feb,Pit South,Shift B,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Preventive Lubrication,2.79,0
+96,2025-02-09,2,Feb,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Weather Delay,Pit Waterlogging,2.96,1
+97,2025-02-09,2,Feb,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,2.28,1
+98,2025-02-10,2,Feb,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Crusher Liner Jam,4.1,1
+99,2025-02-10,2,Feb,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,4.6,1
+100,2025-02-10,2,Feb,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,1.73,0
+101,2025-02-11,2,Feb,Pit North,Shift C,EQ-EXC-01,Excavator,Power Failure,Transformer Trip,4.54,1
+102,2025-02-11,2,Feb,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Scheduled Filter Change,4.88,0
+103,2025-02-12,2,Feb,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Safety Audit Stop,0.98,0
+104,2025-02-12,2,Feb,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,3.5,1
+105,2025-02-13,2,Feb,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Scheduled Filter Change,2.05,0
+106,2025-02-13,2,Feb,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Power Failure,Grid Substation Trip,5.3,1
+107,2025-02-13,2,Feb,Pit North,Shift A,EQ-DMP-01,Dump Truck,Weather Delay,Pit Waterlogging,2.73,1
+108,2025-02-14,2,Feb,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Operational Delay,Haul Road Congestion,2.33,1
+109,2025-02-14,2,Feb,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Grid Substation Trip,3.14,1
+110,2025-02-15,2,Feb,Pit South,Shift B,EQ-EXC-02,Excavator,Scheduled Maintenance,Safety Audit Stop,2.8,0
+111,2025-02-15,2,Feb,Pit North,Shift C,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,3.16,0
+112,2025-02-16,2,Feb,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,3.82,1
+113,2025-02-16,2,Feb,Pit South,Shift C,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,3.63,0
+114,2025-02-16,2,Feb,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Gearbox Bearing Failure,4.22,1
+115,2025-02-17,2,Feb,Pit South,Shift B,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,2.93,1
+116,2025-02-17,2,Feb,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,3.46,1
+117,2025-02-17,2,Feb,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,1.42,1
+118,2025-02-18,2,Feb,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Grid Substation Trip,1.67,1
+119,2025-02-18,2,Feb,Pit South,Shift A,EQ-DMP-02,Dump Truck,Power Failure,Feeder Cable Fault,2.76,1
+120,2025-02-18,2,Feb,Pit South,Shift A,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,1.64,1
+121,2025-02-19,2,Feb,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Power Failure,Feeder Cable Fault,2.66,1
+122,2025-02-19,2,Feb,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Hydraulic Hose Rupture,3.89,1
+123,2025-02-20,2,Feb,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,2.72,0
+124,2025-02-20,2,Feb,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Lightning Safety Halt,1.27,1
+125,2025-02-21,2,Feb,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.44,0
+126,2025-02-21,2,Feb,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Power Failure,Voltage Fluctuation Stop,3.42,1
+127,2025-02-22,2,Feb,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,0.69,1
+128,2025-02-22,2,Feb,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Pit Waterlogging,2.51,1
+129,2025-02-22,2,Feb,Pit South,Shift B,EQ-EXC-02,Excavator,Mechanical Breakdown,Crusher Liner Jam,4.61,1
+130,2025-02-23,2,Feb,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Power Failure,Feeder Cable Fault,4.62,1
+131,2025-02-23,2,Feb,Pit North,Shift B,EQ-EXC-01,Excavator,Operational Delay,Haul Road Congestion,1.79,1
+132,2025-02-24,2,Feb,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Power Failure,Grid Substation Trip,0.58,1
+133,2025-02-24,2,Feb,Pit South,Shift B,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,2.6,1
+134,2025-02-25,2,Feb,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,2.7,1
+135,2025-02-25,2,Feb,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,3.6,1
+136,2025-02-26,2,Feb,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Power Failure,Transformer Trip,2.97,1
+137,2025-02-26,2,Feb,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Power Failure,Transformer Trip,3.73,1
+138,2025-02-27,2,Feb,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Operational Delay,Shift Handover Delay,0.68,1
+139,2025-02-27,2,Feb,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Engine Overheating,4.45,1
+140,2025-02-27,2,Feb,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Safety Audit Stop,0.55,0
+141,2025-02-28,2,Feb,Pit North,Shift A,EQ-EXC-01,Excavator,Scheduled Maintenance,Belt Tension Inspection,3.24,0
+142,2025-02-28,2,Feb,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,0.9,1
+143,2025-03-01,3,Mar,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,3.06,1
+144,2025-03-01,3,Mar,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,1.07,1
+145,2025-03-02,3,Mar,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,5.16,1
+146,2025-03-02,3,Mar,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Engine Overheating,4.63,1
+147,2025-03-02,3,Mar,Pit South,Shift C,EQ-EXC-02,Excavator,Scheduled Maintenance,Belt Tension Inspection,0.54,0
+148,2025-03-03,3,Mar,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,4.32,1
+149,2025-03-03,3,Mar,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,5.08,1
+150,2025-03-03,3,Mar,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Pit Waterlogging,5.24,1
+151,2025-03-04,3,Mar,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Operational Delay,Haul Road Congestion,1.74,1
+152,2025-03-04,3,Mar,Pit North,Shift C,EQ-EXC-01,Excavator,Operational Delay,Shift Handover Delay,1.05,1
+153,2025-03-05,3,Mar,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Belt Tension Inspection,2.26,0
+154,2025-03-05,3,Mar,Pit South,Shift C,EQ-EXC-02,Excavator,Scheduled Maintenance,Safety Audit Stop,1.8,0
+155,2025-03-05,3,Mar,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Voltage Fluctuation Stop,2.72,1
+156,2025-03-06,3,Mar,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.75,0
+157,2025-03-06,3,Mar,Pit South,Shift B,EQ-DMP-02,Dump Truck,Power Failure,Feeder Cable Fault,2.15,1
+158,2025-03-07,3,Mar,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,5.85,1
+159,2025-03-07,3,Mar,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Weather Delay,Lightning Safety Halt,4.67,1
+160,2025-03-08,3,Mar,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,3.93,1
+161,2025-03-08,3,Mar,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Preventive Lubrication,2.47,0
+162,2025-03-09,3,Mar,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Operational Delay,Shift Handover Delay,1.66,1
+163,2025-03-09,3,Mar,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.03,0
+164,2025-03-09,3,Mar,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,6.02,1
+165,2025-03-10,3,Mar,Pit North,Shift B,EQ-DMP-01,Dump Truck,Power Failure,Feeder Cable Fault,3.85,1
+166,2025-03-10,3,Mar,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Heavy Rain Haul Stop,0.88,1
+167,2025-03-10,3,Mar,Pit North,Shift A,EQ-DMP-01,Dump Truck,Weather Delay,Lightning Safety Halt,3.26,1
+168,2025-03-11,3,Mar,Pit North,Shift C,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Safety Audit Stop,5.07,0
+169,2025-03-11,3,Mar,Pit North,Shift A,EQ-EXC-01,Excavator,Power Failure,Voltage Fluctuation Stop,3.81,1
+170,2025-03-12,3,Mar,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Grid Substation Trip,3.5,1
+171,2025-03-12,3,Mar,Pit South,Shift A,EQ-EXC-02,Excavator,Operational Delay,Shift Handover Delay,1.54,1
+172,2025-03-13,3,Mar,Pit North,Shift B,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,3.32,0
+173,2025-03-13,3,Mar,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Operational Delay,Shift Handover Delay,1.77,1
+174,2025-03-14,3,Mar,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Transformer Trip,3.9,1
+175,2025-03-14,3,Mar,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Power Failure,Feeder Cable Fault,2.55,1
+176,2025-03-15,3,Mar,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Transformer Trip,1.11,1
+177,2025-03-15,3,Mar,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Operational Delay,Material Stockpile Wait,1.53,1
+178,2025-03-15,3,Mar,Pit North,Shift C,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,2.17,0
+179,2025-03-16,3,Mar,Pit South,Shift C,EQ-EXC-02,Excavator,Power Failure,Voltage Fluctuation Stop,2.8,1
+180,2025-03-16,3,Mar,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,2.97,1
+181,2025-03-17,3,Mar,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Operational Delay,Shift Handover Delay,0.5,1
+182,2025-03-17,3,Mar,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,3.01,1
+183,2025-03-18,3,Mar,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,3.53,1
+184,2025-03-18,3,Mar,Pit South,Shift A,EQ-EXC-02,Excavator,Power Failure,Feeder Cable Fault,3.17,1
+185,2025-03-19,3,Mar,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,2.11,1
+186,2025-03-19,3,Mar,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,1.26,1
+187,2025-03-20,3,Mar,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,4.28,1
+188,2025-03-20,3,Mar,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Preventive Lubrication,3.86,0
+189,2025-03-20,3,Mar,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Power Failure,Grid Substation Trip,4.03,1
+190,2025-03-21,3,Mar,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.38,0
+191,2025-03-21,3,Mar,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Crusher Liner Jam,5.32,1
+192,2025-03-22,3,Mar,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Gearbox Bearing Failure,4.54,1
+193,2025-03-22,3,Mar,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Grid Substation Trip,3.87,1
+194,2025-03-23,3,Mar,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Engine Overheating,1.28,1
+195,2025-03-23,3,Mar,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Power Failure,Grid Substation Trip,1.89,1
+196,2025-03-23,3,Mar,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Operational Delay,Shift Handover Delay,0.7,1
+197,2025-03-24,3,Mar,Pit South,Shift A,EQ-EXC-02,Excavator,Scheduled Maintenance,Safety Audit Stop,2.28,0
+198,2025-03-24,3,Mar,Pit South,Shift C,EQ-EXC-02,Excavator,Scheduled Maintenance,Safety Audit Stop,1.52,0
+199,2025-03-25,3,Mar,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Power Failure,Feeder Cable Fault,2.29,1
+200,2025-03-25,3,Mar,Pit South,Shift A,EQ-EXC-02,Excavator,Operational Delay,Material Stockpile Wait,0.82,1
+201,2025-03-25,3,Mar,Pit North,Shift A,EQ-EXC-01,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,2.08,1
+202,2025-03-26,3,Mar,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,1.71,0
+203,2025-03-26,3,Mar,Pit South,Shift B,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Safety Audit Stop,3.93,0
+204,2025-03-26,3,Mar,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,3.64,0
+205,2025-03-27,3,Mar,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,3.55,1
+206,2025-03-27,3,Mar,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Operational Delay,Shift Handover Delay,2.04,1
+207,2025-03-28,3,Mar,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,3.11,1
+208,2025-03-28,3,Mar,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Voltage Fluctuation Stop,1.37,1
+209,2025-03-29,3,Mar,Pit North,Shift B,EQ-EXC-01,Excavator,Power Failure,Transformer Trip,1.92,1
+210,2025-03-29,3,Mar,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,4.12,1
+211,2025-03-29,3,Mar,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Voltage Fluctuation Stop,3.41,1
+212,2025-03-30,3,Mar,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Power Failure,Voltage Fluctuation Stop,2.36,1
+213,2025-03-30,3,Mar,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,2.7,0
+214,2025-03-31,3,Mar,Pit North,Shift C,EQ-EXC-01,Excavator,Power Failure,Voltage Fluctuation Stop,0.95,1
+215,2025-03-31,3,Mar,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Transformer Trip,0.95,1
+216,2025-03-31,3,Mar,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,2,1
+217,2025-04-01,4,Apr,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Engine Overheating,2.09,1
+218,2025-04-01,4,Apr,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Engine Overheating,3.76,1
+219,2025-04-02,4,Apr,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,4.62,1
+220,2025-04-02,4,Apr,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Heavy Rain Haul Stop,3.25,1
+221,2025-04-03,4,Apr,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Belt Tension Inspection,2.86,0
+222,2025-04-03,4,Apr,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,1.75,0
+223,2025-04-04,4,Apr,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Power Failure,Voltage Fluctuation Stop,4.39,1
+224,2025-04-04,4,Apr,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Lightning Safety Halt,4.74,1
+225,2025-04-05,4,Apr,Pit North,Shift C,EQ-EXC-01,Excavator,Scheduled Maintenance,Preventive Lubrication,2.57,0
+226,2025-04-05,4,Apr,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,2.82,1
+227,2025-04-06,4,Apr,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,1.61,1
+228,2025-04-06,4,Apr,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Grid Substation Trip,3.81,1
+229,2025-04-07,4,Apr,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,6.97,1
+230,2025-04-07,4,Apr,Pit South,Shift B,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,2.09,1
+231,2025-04-08,4,Apr,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Crusher Liner Jam,2.74,1
+232,2025-04-08,4,Apr,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Weather Delay,Lightning Safety Halt,4.48,1
+233,2025-04-09,4,Apr,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Hydraulic Hose Rupture,4.39,1
+234,2025-04-09,4,Apr,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,5.07,1
+235,2025-04-10,4,Apr,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,3.29,1
+236,2025-04-10,4,Apr,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Engine Overheating,3.91,1
+237,2025-04-10,4,Apr,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,1.1,1
+238,2025-04-11,4,Apr,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Engine Overheating,2.79,1
+239,2025-04-11,4,Apr,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Operational Delay,Haul Road Congestion,1.42,1
+240,2025-04-12,4,Apr,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Heavy Rain Haul Stop,4.02,1
+241,2025-04-12,4,Apr,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Transformer Trip,1.88,1
+242,2025-04-13,4,Apr,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,4.56,1
+243,2025-04-13,4,Apr,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Preventive Lubrication,2.87,0
+244,2025-04-14,4,Apr,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,2.35,1
+245,2025-04-14,4,Apr,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Preventive Lubrication,2.75,0
+246,2025-04-14,4,Apr,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Power Failure,Feeder Cable Fault,4.98,1
+247,2025-04-15,4,Apr,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Transformer Trip,4.79,1
+248,2025-04-15,4,Apr,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,2.51,1
+249,2025-04-16,4,Apr,Pit North,Shift A,EQ-EXC-01,Excavator,Power Failure,Grid Substation Trip,1.44,1
+250,2025-04-16,4,Apr,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Engine Overheating,5.52,1
+251,2025-04-16,4,Apr,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Voltage Fluctuation Stop,4.33,1
+252,2025-04-17,4,Apr,Pit South,Shift B,EQ-EXC-02,Excavator,Mechanical Breakdown,Engine Overheating,3.28,1
+253,2025-04-17,4,Apr,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Weather Delay,Heavy Rain Haul Stop,1.6,1
+254,2025-04-17,4,Apr,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Hydraulic Hose Rupture,2.07,1
+255,2025-04-18,4,Apr,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,1.05,1
+256,2025-04-18,4,Apr,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Transformer Trip,4.05,1
+257,2025-04-18,4,Apr,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Pit Waterlogging,1.19,1
+258,2025-04-19,4,Apr,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,4.6,1
+259,2025-04-19,4,Apr,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,5.25,1
+260,2025-04-20,4,Apr,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Transformer Trip,1.66,1
+261,2025-04-20,4,Apr,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Engine Overheating,2.17,1
+262,2025-04-20,4,Apr,Pit North,Shift A,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,3.72,1
+263,2025-04-21,4,Apr,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Engine Overheating,5.31,1
+264,2025-04-21,4,Apr,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Gearbox Bearing Failure,1.29,1
+265,2025-04-21,4,Apr,Pit North,Shift A,EQ-EXC-01,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,2.83,1
+266,2025-04-22,4,Apr,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,4.46,1
+267,2025-04-22,4,Apr,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Scheduled Filter Change,2.09,0
+268,2025-04-23,4,Apr,Pit South,Shift A,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,4.63,1
+269,2025-04-23,4,Apr,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,4.68,1
+270,2025-04-23,4,Apr,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Operational Delay,Shift Handover Delay,0.87,1
+271,2025-04-24,4,Apr,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Engine Overheating,3.94,1
+272,2025-04-24,4,Apr,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,1.39,1
+273,2025-04-25,4,Apr,Pit North,Shift C,EQ-EXC-01,Excavator,Scheduled Maintenance,Safety Audit Stop,3.33,0
+274,2025-04-25,4,Apr,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Crusher Liner Jam,3.54,1
+275,2025-04-26,4,Apr,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,3.92,1
+276,2025-04-26,4,Apr,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,3.41,1
+277,2025-04-27,4,Apr,Pit South,Shift A,EQ-DMP-02,Dump Truck,Operational Delay,Material Stockpile Wait,2.89,1
+278,2025-04-27,4,Apr,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Power Failure,Grid Substation Trip,3.34,1
+279,2025-04-28,4,Apr,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Weather Delay,Pit Waterlogging,4.34,1
+280,2025-04-28,4,Apr,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,3.61,1
+281,2025-04-28,4,Apr,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,0.87,0
+282,2025-04-29,4,Apr,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Engine Overheating,2.75,1
+283,2025-04-29,4,Apr,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,3.52,1
+284,2025-04-30,4,Apr,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Belt Tension Inspection,2.47,0
+285,2025-04-30,4,Apr,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Engine Overheating,5.33,1
+286,2025-04-30,4,Apr,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Weather Delay,Pit Waterlogging,3.7,1
+287,2025-05-01,5,May,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,2.34,1
+288,2025-05-01,5,May,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Crusher Liner Jam,1.83,1
+289,2025-05-01,5,May,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Power Failure,Grid Substation Trip,3.97,1
+290,2025-05-02,5,May,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,1.78,0
+291,2025-05-02,5,May,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,3.6,1
+292,2025-05-03,5,May,Pit South,Shift C,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,3.66,1
+293,2025-05-03,5,May,Pit North,Shift C,EQ-EXC-01,Excavator,Power Failure,Grid Substation Trip,1.48,1
+294,2025-05-03,5,May,Pit North,Shift B,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,2.08,0
+295,2025-05-04,5,May,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.72,0
+296,2025-05-04,5,May,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Grid Substation Trip,2.44,1
+297,2025-05-05,5,May,Pit South,Shift B,EQ-DMP-02,Dump Truck,Power Failure,Transformer Trip,3.22,1
+298,2025-05-05,5,May,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Operational Delay,Shift Handover Delay,1.87,1
+299,2025-05-06,5,May,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Operational Delay,Haul Road Congestion,1.82,1
+300,2025-05-06,5,May,Pit South,Shift A,EQ-DMP-02,Dump Truck,Power Failure,Transformer Trip,2.67,1
+301,2025-05-07,5,May,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,0.5,1
+302,2025-05-07,5,May,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Weather Delay,Pit Waterlogging,0.82,1
+303,2025-05-08,5,May,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,3.46,1
+304,2025-05-08,5,May,Pit North,Shift C,EQ-EXC-01,Excavator,Scheduled Maintenance,Preventive Lubrication,2.99,0
+305,2025-05-08,5,May,Pit South,Shift A,EQ-EXC-02,Excavator,Scheduled Maintenance,Scheduled Filter Change,1.96,0
+306,2025-05-09,5,May,Pit South,Shift C,EQ-DMP-02,Dump Truck,Operational Delay,Haul Road Congestion,1.67,1
+307,2025-05-09,5,May,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,3.1,1
+308,2025-05-09,5,May,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Grid Substation Trip,2.1,1
+309,2025-05-10,5,May,Pit South,Shift C,EQ-EXC-02,Excavator,Operational Delay,Material Stockpile Wait,2.01,1
+310,2025-05-10,5,May,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,3.62,1
+311,2025-05-11,5,May,Pit North,Shift C,EQ-EXC-01,Excavator,Scheduled Maintenance,Safety Audit Stop,2.98,0
+312,2025-05-11,5,May,Pit North,Shift B,EQ-EXC-01,Excavator,Power Failure,Feeder Cable Fault,4.04,1
+313,2025-05-12,5,May,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Preventive Lubrication,3.17,0
+314,2025-05-12,5,May,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,3.8,1
+315,2025-05-13,5,May,Pit North,Shift C,EQ-EXC-01,Excavator,Scheduled Maintenance,Safety Audit Stop,3.74,0
+316,2025-05-13,5,May,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,2.16,1
+317,2025-05-14,5,May,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Preventive Lubrication,0.99,0
+318,2025-05-14,5,May,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,2.46,1
+319,2025-05-15,5,May,Pit North,Shift A,EQ-EXC-01,Excavator,Scheduled Maintenance,Safety Audit Stop,2.74,0
+320,2025-05-15,5,May,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,4.41,1
+321,2025-05-16,5,May,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Preventive Lubrication,2.18,0
+322,2025-05-16,5,May,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Weather Delay,Pit Waterlogging,5.33,1
+323,2025-05-16,5,May,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Power Failure,Grid Substation Trip,5.16,1
+324,2025-05-17,5,May,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,4.79,1
+325,2025-05-17,5,May,Pit North,Shift B,EQ-EXC-01,Excavator,Power Failure,Grid Substation Trip,3.26,1
+326,2025-05-18,5,May,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Operational Delay,Shift Handover Delay,1.98,1
+327,2025-05-18,5,May,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Crusher Liner Jam,2.12,1
+328,2025-05-19,5,May,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Hydraulic Hose Rupture,5.32,1
+329,2025-05-19,5,May,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,5.23,1
+330,2025-05-20,5,May,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,1.87,0
+331,2025-05-20,5,May,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Transformer Trip,2.57,1
+332,2025-05-20,5,May,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Belt Tension Inspection,2.74,0
+333,2025-05-21,5,May,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Preventive Lubrication,3.68,0
+334,2025-05-21,5,May,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Power Failure,Transformer Trip,2.53,1
+335,2025-05-22,5,May,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Safety Audit Stop,3.62,0
+336,2025-05-22,5,May,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Operational Delay,Material Stockpile Wait,1.07,1
+337,2025-05-23,5,May,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Lightning Safety Halt,3.52,1
+338,2025-05-23,5,May,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Crusher Liner Jam,1.94,1
+339,2025-05-24,5,May,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,1.64,1
+340,2025-05-24,5,May,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Crusher Liner Jam,2.9,1
+341,2025-05-25,5,May,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Scheduled Filter Change,1.12,0
+342,2025-05-25,5,May,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,1.9,1
+343,2025-05-25,5,May,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,0.9,1
+344,2025-05-26,5,May,Pit North,Shift A,EQ-EXC-01,Excavator,Scheduled Maintenance,Preventive Lubrication,3.74,0
+345,2025-05-26,5,May,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Belt Tension Inspection,2.61,0
+346,2025-05-26,5,May,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.22,0
+347,2025-05-27,5,May,Pit North,Shift A,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,2.95,1
+348,2025-05-27,5,May,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,3.04,1
+349,2025-05-27,5,May,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,2.4,1
+350,2025-05-28,5,May,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Belt Tension Inspection,2.2,0
+351,2025-05-28,5,May,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,3.57,1
+352,2025-05-29,5,May,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Scheduled Filter Change,2.24,0
+353,2025-05-29,5,May,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Pit Waterlogging,2.74,1
+354,2025-05-29,5,May,Pit South,Shift C,EQ-EXC-02,Excavator,Operational Delay,Haul Road Congestion,2.63,1
+355,2025-05-30,5,May,Pit South,Shift B,EQ-EXC-02,Excavator,Mechanical Breakdown,Crusher Liner Jam,2.88,1
+356,2025-05-30,5,May,Pit South,Shift B,EQ-EXC-02,Excavator,Scheduled Maintenance,Scheduled Filter Change,3.95,0
+357,2025-05-31,5,May,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,2.49,0
+358,2025-05-31,5,May,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Preventive Lubrication,2.2,0
+359,2025-05-31,5,May,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,3.68,1
+360,2025-06-01,6,Jun,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Engine Overheating,3.47,1
+361,2025-06-01,6,Jun,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,5.87,1
+362,2025-06-02,6,Jun,Pit North,Shift B,EQ-DMP-01,Dump Truck,Power Failure,Voltage Fluctuation Stop,1.95,1
+363,2025-06-02,6,Jun,Pit North,Shift B,EQ-EXC-01,Excavator,Power Failure,Voltage Fluctuation Stop,3.41,1
+364,2025-06-02,6,Jun,Pit North,Shift B,EQ-DMP-01,Dump Truck,Power Failure,Voltage Fluctuation Stop,5.46,1
+365,2025-06-03,6,Jun,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Transformer Trip,2.99,1
+366,2025-06-03,6,Jun,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Engine Overheating,3.72,1
+367,2025-06-04,6,Jun,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,5.68,1
+368,2025-06-04,6,Jun,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,3.68,1
+369,2025-06-05,6,Jun,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Grid Substation Trip,4.94,1
+370,2025-06-05,6,Jun,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,1.53,1
+371,2025-06-05,6,Jun,Pit South,Shift B,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,2.85,1
+372,2025-06-06,6,Jun,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Voltage Fluctuation Stop,6.32,1
+373,2025-06-06,6,Jun,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,1.63,0
+374,2025-06-07,6,Jun,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,2.26,1
+375,2025-06-07,6,Jun,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Weather Delay,Heavy Rain Haul Stop,3.4,1
+376,2025-06-08,6,Jun,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Power Failure,Transformer Trip,3.26,1
+377,2025-06-08,6,Jun,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Voltage Fluctuation Stop,3.14,1
+378,2025-06-08,6,Jun,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,2.38,1
+379,2025-06-09,6,Jun,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Preventive Lubrication,1.75,0
+380,2025-06-09,6,Jun,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Engine Overheating,5.33,1
+381,2025-06-10,6,Jun,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,3.43,1
+382,2025-06-10,6,Jun,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,2.61,1
+383,2025-06-11,6,Jun,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,2.46,0
+384,2025-06-11,6,Jun,Pit North,Shift B,EQ-EXC-01,Excavator,Scheduled Maintenance,Preventive Lubrication,2.54,0
+385,2025-06-11,6,Jun,Pit South,Shift C,EQ-EXC-02,Excavator,Scheduled Maintenance,Preventive Lubrication,1.4,0
+386,2025-06-12,6,Jun,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Belt Tension Inspection,3.08,0
+387,2025-06-12,6,Jun,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Power Failure,Voltage Fluctuation Stop,2.94,1
+388,2025-06-12,6,Jun,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Operational Delay,Haul Road Congestion,1.47,1
+389,2025-06-13,6,Jun,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Preventive Lubrication,3.22,0
+390,2025-06-13,6,Jun,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Pit Waterlogging,1.4,1
+391,2025-06-14,6,Jun,Pit North,Shift B,EQ-EXC-01,Excavator,Power Failure,Grid Substation Trip,3.26,1
+392,2025-06-14,6,Jun,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Operational Delay,Shift Handover Delay,1.46,1
+393,2025-06-15,6,Jun,Pit South,Shift C,EQ-EXC-02,Excavator,Operational Delay,Shift Handover Delay,1.31,1
+394,2025-06-15,6,Jun,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Voltage Fluctuation Stop,3.9,1
+395,2025-06-15,6,Jun,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Crusher Liner Jam,4.5,1
+396,2025-06-16,6,Jun,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Voltage Fluctuation Stop,5.77,1
+397,2025-06-16,6,Jun,Pit North,Shift B,EQ-DMP-01,Dump Truck,Power Failure,Feeder Cable Fault,3.2,1
+398,2025-06-16,6,Jun,Pit South,Shift C,EQ-EXC-02,Excavator,Power Failure,Transformer Trip,4.54,1
+399,2025-06-17,6,Jun,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Belt Tension Inspection,1.64,0
+400,2025-06-17,6,Jun,Pit North,Shift A,EQ-DMP-01,Dump Truck,Power Failure,Grid Substation Trip,1.17,1
+401,2025-06-17,6,Jun,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,4.68,1
+402,2025-06-18,6,Jun,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,2,0
+403,2025-06-18,6,Jun,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Voltage Fluctuation Stop,3.06,1
+404,2025-06-19,6,Jun,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Weather Delay,Heavy Rain Haul Stop,3.97,1
+405,2025-06-19,6,Jun,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,4.05,1
+406,2025-06-20,6,Jun,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,2.9,1
+407,2025-06-20,6,Jun,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Crusher Liner Jam,3.26,1
+408,2025-06-21,6,Jun,Pit North,Shift A,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,3.89,1
+409,2025-06-21,6,Jun,Pit South,Shift B,EQ-DMP-02,Dump Truck,Power Failure,Feeder Cable Fault,3.45,1
+410,2025-06-22,6,Jun,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Belt Tension Inspection,2.32,0
+411,2025-06-22,6,Jun,Pit North,Shift B,EQ-DMP-01,Dump Truck,Weather Delay,Heavy Rain Haul Stop,1.3,1
+412,2025-06-23,6,Jun,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,3.34,1
+413,2025-06-23,6,Jun,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Operational Delay,Shift Handover Delay,0.5,1
+414,2025-06-23,6,Jun,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Power Failure,Grid Substation Trip,2.78,1
+415,2025-06-24,6,Jun,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,3.76,1
+416,2025-06-24,6,Jun,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Engine Overheating,6.21,1
+417,2025-06-24,6,Jun,Pit North,Shift C,EQ-EXC-01,Excavator,Power Failure,Transformer Trip,3.01,1
+418,2025-06-25,6,Jun,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,3.57,1
+419,2025-06-25,6,Jun,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Engine Overheating,3.17,1
+420,2025-06-25,6,Jun,Pit South,Shift B,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,3.41,1
+421,2025-06-26,6,Jun,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Operational Delay,Shift Handover Delay,0.9,1
+422,2025-06-26,6,Jun,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Scheduled Filter Change,3.02,0
+423,2025-06-27,6,Jun,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,3.18,1
+424,2025-06-27,6,Jun,Pit North,Shift B,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Preventive Lubrication,2.38,0
+425,2025-06-28,6,Jun,Pit North,Shift A,EQ-EXC-01,Excavator,Scheduled Maintenance,Preventive Lubrication,1.45,0
+426,2025-06-28,6,Jun,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Safety Audit Stop,0.5,0
+427,2025-06-28,6,Jun,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Belt Tension Inspection,0.96,0
+428,2025-06-29,6,Jun,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,2.82,1
+429,2025-06-29,6,Jun,Pit South,Shift B,EQ-EXC-02,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,3.11,1
+430,2025-06-30,6,Jun,Pit South,Shift C,EQ-EXC-02,Excavator,Operational Delay,Material Stockpile Wait,1.26,1
+431,2025-06-30,6,Jun,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,2.38,1
+432,2025-06-30,6,Jun,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Weather Delay,Pit Waterlogging,1.96,1
+433,2025-07-01,7,Jul,Pit South,Shift C,EQ-EXC-02,Excavator,Operational Delay,Material Stockpile Wait,2.05,1
+434,2025-07-01,7,Jul,Pit North,Shift B,EQ-EXC-01,Excavator,Power Failure,Transformer Trip,4.26,1
+435,2025-07-01,7,Jul,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,2.83,1
+436,2025-07-01,7,Jul,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Transformer Trip,1.98,1
+437,2025-07-02,7,Jul,Pit South,Shift A,EQ-EXC-02,Excavator,Scheduled Maintenance,Preventive Lubrication,2.86,0
+438,2025-07-02,7,Jul,Pit South,Shift A,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,4.65,1
+439,2025-07-02,7,Jul,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Heavy Rain Haul Stop,1.59,1
+440,2025-07-03,7,Jul,Pit South,Shift C,EQ-EXC-02,Excavator,Power Failure,Feeder Cable Fault,2.1,1
+441,2025-07-03,7,Jul,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,0.85,1
+442,2025-07-03,7,Jul,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Weather Delay,Lightning Safety Halt,2.72,1
+443,2025-07-04,7,Jul,Pit North,Shift B,EQ-DMP-01,Dump Truck,Power Failure,Grid Substation Trip,3.24,1
+444,2025-07-04,7,Jul,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Pit Waterlogging,1.88,1
+445,2025-07-04,7,Jul,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Heavy Rain Haul Stop,3.59,1
+446,2025-07-05,7,Jul,Pit South,Shift B,EQ-EXC-02,Excavator,Operational Delay,Shift Handover Delay,0.7,1
+447,2025-07-05,7,Jul,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Hydraulic Hose Rupture,5.12,1
+448,2025-07-05,7,Jul,Pit South,Shift A,EQ-DMP-02,Dump Truck,Power Failure,Feeder Cable Fault,0.5,1
+449,2025-07-06,7,Jul,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Weather Delay,Heavy Rain Haul Stop,4,1
+450,2025-07-06,7,Jul,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Lightning Safety Halt,4.16,1
+451,2025-07-06,7,Jul,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,1.2,1
+452,2025-07-06,7,Jul,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Heavy Rain Haul Stop,1.98,1
+453,2025-07-07,7,Jul,Pit North,Shift A,EQ-DMP-01,Dump Truck,Power Failure,Grid Substation Trip,1.31,1
+454,2025-07-07,7,Jul,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Engine Overheating,2.86,1
+455,2025-07-07,7,Jul,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Gearbox Bearing Failure,4.35,1
+456,2025-07-07,7,Jul,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Pit Waterlogging,2.95,1
+457,2025-07-08,7,Jul,Pit South,Shift B,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Safety Audit Stop,2.89,0
+458,2025-07-08,7,Jul,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Heavy Rain Haul Stop,2.23,1
+459,2025-07-08,7,Jul,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,3.6,1
+460,2025-07-08,7,Jul,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Lightning Safety Halt,3.36,1
+461,2025-07-09,7,Jul,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Weather Delay,Pit Waterlogging,3.07,1
+462,2025-07-09,7,Jul,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,0.5,1
+463,2025-07-09,7,Jul,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,4.3,1
+464,2025-07-10,7,Jul,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Transformer Trip,1.3,1
+465,2025-07-10,7,Jul,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,1.79,0
+466,2025-07-10,7,Jul,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Power Failure,Feeder Cable Fault,1.7,1
+467,2025-07-10,7,Jul,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Pit Waterlogging,3.85,1
+468,2025-07-11,7,Jul,Pit South,Shift A,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,4.64,1
+469,2025-07-11,7,Jul,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Weather Delay,Heavy Rain Haul Stop,2.72,1
+470,2025-07-11,7,Jul,Pit South,Shift A,EQ-DMP-02,Dump Truck,Weather Delay,Pit Waterlogging,4.71,1
+471,2025-07-11,7,Jul,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Hydraulic Hose Rupture,3.98,1
+472,2025-07-12,7,Jul,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Operational Delay,Haul Road Congestion,1.08,1
+473,2025-07-12,7,Jul,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,2.01,1
+474,2025-07-12,7,Jul,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Power Failure,Feeder Cable Fault,5.05,1
+475,2025-07-13,7,Jul,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,3.89,1
+476,2025-07-13,7,Jul,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,3.23,1
+477,2025-07-13,7,Jul,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,1.51,1
+478,2025-07-14,7,Jul,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Weather Delay,Heavy Rain Haul Stop,1.47,1
+479,2025-07-14,7,Jul,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,2.15,1
+480,2025-07-14,7,Jul,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,2.48,1
+481,2025-07-14,7,Jul,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Grid Substation Trip,1.98,1
+482,2025-07-15,7,Jul,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Weather Delay,Lightning Safety Halt,3.56,1
+483,2025-07-15,7,Jul,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,1.83,1
+484,2025-07-15,7,Jul,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,3.06,1
+485,2025-07-16,7,Jul,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,4.39,1
+486,2025-07-16,7,Jul,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Scheduled Filter Change,2.73,0
+487,2025-07-16,7,Jul,Pit South,Shift A,EQ-DMP-02,Dump Truck,Weather Delay,Pit Waterlogging,1.41,1
+488,2025-07-16,7,Jul,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,3.45,1
+489,2025-07-17,7,Jul,Pit North,Shift B,EQ-EXC-01,Excavator,Scheduled Maintenance,Scheduled Filter Change,2.75,0
+490,2025-07-17,7,Jul,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Pit Waterlogging,3.39,1
+491,2025-07-17,7,Jul,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Pit Waterlogging,3.81,1
+492,2025-07-18,7,Jul,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,1.32,1
+493,2025-07-18,7,Jul,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Weather Delay,Heavy Rain Haul Stop,2.78,1
+494,2025-07-18,7,Jul,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,2.84,1
+495,2025-07-18,7,Jul,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Preventive Lubrication,2.91,0
+496,2025-07-19,7,Jul,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Belt Tension Inspection,1.33,0
+497,2025-07-19,7,Jul,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Operational Delay,Haul Road Congestion,1.41,1
+498,2025-07-19,7,Jul,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Power Failure,Transformer Trip,2.41,1
+499,2025-07-20,7,Jul,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Engine Overheating,4.48,1
+500,2025-07-20,7,Jul,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Weather Delay,Pit Waterlogging,1.65,1
+501,2025-07-20,7,Jul,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Lightning Safety Halt,3.46,1
+502,2025-07-21,7,Jul,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,0.5,1
+503,2025-07-21,7,Jul,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Weather Delay,Heavy Rain Haul Stop,2.98,1
+504,2025-07-21,7,Jul,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.54,0
+505,2025-07-22,7,Jul,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Belt Tension Inspection,2.35,0
+506,2025-07-22,7,Jul,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,3.11,0
+507,2025-07-22,7,Jul,Pit North,Shift B,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Safety Audit Stop,2.72,0
+508,2025-07-23,7,Jul,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,3.71,1
+509,2025-07-23,7,Jul,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Pit Waterlogging,3.02,1
+510,2025-07-23,7,Jul,Pit North,Shift B,EQ-EXC-01,Excavator,Scheduled Maintenance,Preventive Lubrication,2.6,0
+511,2025-07-24,7,Jul,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Power Failure,Grid Substation Trip,2.1,1
+512,2025-07-24,7,Jul,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,2.91,1
+513,2025-07-24,7,Jul,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Voltage Fluctuation Stop,4.57,1
+514,2025-07-24,7,Jul,Pit North,Shift B,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Safety Audit Stop,2.28,0
+515,2025-07-25,7,Jul,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Scheduled Filter Change,2.54,0
+516,2025-07-25,7,Jul,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Weather Delay,Pit Waterlogging,2.63,1
+517,2025-07-25,7,Jul,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,3.03,1
+518,2025-07-26,7,Jul,Pit North,Shift C,EQ-DMP-01,Dump Truck,Operational Delay,Material Stockpile Wait,2.06,1
+519,2025-07-26,7,Jul,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Heavy Rain Haul Stop,4.23,1
+520,2025-07-26,7,Jul,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Transformer Trip,3.11,1
+521,2025-07-27,7,Jul,Pit South,Shift B,EQ-EXC-02,Excavator,Weather Delay,Lightning Safety Halt,1.6,1
+522,2025-07-27,7,Jul,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Weather Delay,Heavy Rain Haul Stop,0.5,1
+523,2025-07-27,7,Jul,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Engine Overheating,5.74,1
+524,2025-07-28,7,Jul,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Weather Delay,Pit Waterlogging,4.08,1
+525,2025-07-28,7,Jul,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,3.3,0
+526,2025-07-28,7,Jul,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,3.35,1
+527,2025-07-29,7,Jul,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Pit Waterlogging,1.54,1
+528,2025-07-29,7,Jul,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Transformer Trip,2,1
+529,2025-07-29,7,Jul,Pit North,Shift B,EQ-DMP-01,Dump Truck,Power Failure,Grid Substation Trip,3.25,1
+530,2025-07-30,7,Jul,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,4.83,1
+531,2025-07-30,7,Jul,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,2.49,1
+532,2025-07-30,7,Jul,Pit North,Shift B,EQ-EXC-01,Excavator,Power Failure,Feeder Cable Fault,4.02,1
+533,2025-07-31,7,Jul,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Feeder Cable Fault,2.05,1
+534,2025-07-31,7,Jul,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Pit Waterlogging,3.02,1
+535,2025-07-31,7,Jul,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,3.15,1
+536,2025-07-31,7,Jul,Pit North,Shift A,EQ-DMP-01,Dump Truck,Weather Delay,Lightning Safety Halt,2.76,1
+537,2025-08-01,8,Aug,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,3.49,1
+538,2025-08-01,8,Aug,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,2.94,1
+539,2025-08-01,8,Aug,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Voltage Fluctuation Stop,3.07,1
+540,2025-08-02,8,Aug,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Engine Overheating,0.69,1
+541,2025-08-02,8,Aug,Pit North,Shift C,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Safety Audit Stop,2.92,0
+542,2025-08-02,8,Aug,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Lightning Safety Halt,4.05,1
+543,2025-08-03,8,Aug,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Pit Waterlogging,1.93,1
+544,2025-08-03,8,Aug,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,2.3,1
+545,2025-08-03,8,Aug,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Weather Delay,Lightning Safety Halt,3.99,1
+546,2025-08-03,8,Aug,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Operational Delay,Material Stockpile Wait,1.57,1
+547,2025-08-04,8,Aug,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,5.98,1
+548,2025-08-04,8,Aug,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Operational Delay,Shift Handover Delay,2.06,1
+549,2025-08-04,8,Aug,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,1.63,1
+550,2025-08-05,8,Aug,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Feeder Cable Fault,4.77,1
+551,2025-08-05,8,Aug,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Power Failure,Grid Substation Trip,2.57,1
+552,2025-08-05,8,Aug,Pit North,Shift A,EQ-DMP-01,Dump Truck,Operational Delay,Shift Handover Delay,0.5,1
+553,2025-08-05,8,Aug,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Crusher Liner Jam,1.94,1
+554,2025-08-06,8,Aug,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,0.53,1
+555,2025-08-06,8,Aug,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Power Failure,Voltage Fluctuation Stop,4.64,1
+556,2025-08-06,8,Aug,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Power Failure,Grid Substation Trip,3.78,1
+557,2025-08-07,8,Aug,Pit North,Shift B,EQ-EXC-01,Excavator,Weather Delay,Lightning Safety Halt,4.56,1
+558,2025-08-07,8,Aug,Pit North,Shift B,EQ-DMP-01,Dump Truck,Weather Delay,Lightning Safety Halt,4.84,1
+559,2025-08-07,8,Aug,Pit South,Shift B,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,2.92,1
+560,2025-08-08,8,Aug,Pit South,Shift C,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,4.24,1
+561,2025-08-08,8,Aug,Pit North,Shift B,EQ-DMP-01,Dump Truck,Weather Delay,Lightning Safety Halt,4.31,1
+562,2025-08-08,8,Aug,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,4.01,1
+563,2025-08-08,8,Aug,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Operational Delay,Shift Handover Delay,1.42,1
+564,2025-08-09,8,Aug,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,6.28,1
+565,2025-08-09,8,Aug,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Gearbox Bearing Failure,5.91,1
+566,2025-08-09,8,Aug,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,3.01,0
+567,2025-08-09,8,Aug,Pit North,Shift C,EQ-DMP-01,Dump Truck,Operational Delay,Haul Road Congestion,2.4,1
+568,2025-08-10,8,Aug,Pit South,Shift C,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,1.28,1
+569,2025-08-10,8,Aug,Pit North,Shift A,EQ-EXC-01,Excavator,Weather Delay,Lightning Safety Halt,3.64,1
+570,2025-08-10,8,Aug,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,1.27,0
+571,2025-08-10,8,Aug,Pit North,Shift A,EQ-DMP-01,Dump Truck,Weather Delay,Lightning Safety Halt,3.21,1
+572,2025-08-11,8,Aug,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Preventive Lubrication,2.56,0
+573,2025-08-11,8,Aug,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Scheduled Filter Change,1.57,0
+574,2025-08-11,8,Aug,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,3.58,1
+575,2025-08-11,8,Aug,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Voltage Fluctuation Stop,2.23,1
+576,2025-08-12,8,Aug,Pit North,Shift B,EQ-EXC-01,Excavator,Scheduled Maintenance,Safety Audit Stop,2.25,0
+577,2025-08-12,8,Aug,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,0.68,1
+578,2025-08-12,8,Aug,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Hydraulic Hose Rupture,3.09,1
+579,2025-08-12,8,Aug,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,1.35,0
+580,2025-08-13,8,Aug,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Belt Tension Inspection,0.57,0
+581,2025-08-13,8,Aug,Pit North,Shift B,EQ-EXC-01,Excavator,Scheduled Maintenance,Scheduled Filter Change,2.03,0
+582,2025-08-13,8,Aug,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Grid Substation Trip,2.58,1
+583,2025-08-14,8,Aug,Pit North,Shift B,EQ-EXC-01,Excavator,Scheduled Maintenance,Safety Audit Stop,2.67,0
+584,2025-08-14,8,Aug,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,2.25,1
+585,2025-08-14,8,Aug,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Pit Waterlogging,4.02,1
+586,2025-08-15,8,Aug,Pit South,Shift A,EQ-EXC-02,Excavator,Scheduled Maintenance,Preventive Lubrication,2.87,0
+587,2025-08-15,8,Aug,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,3.77,1
+588,2025-08-15,8,Aug,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Voltage Fluctuation Stop,4.07,1
+589,2025-08-16,8,Aug,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Heavy Rain Haul Stop,3.55,1
+590,2025-08-16,8,Aug,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Pit Waterlogging,3.12,1
+591,2025-08-16,8,Aug,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,2.43,1
+592,2025-08-16,8,Aug,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Engine Overheating,3.16,1
+593,2025-08-17,8,Aug,Pit North,Shift A,EQ-EXC-01,Excavator,Weather Delay,Heavy Rain Haul Stop,3.05,1
+594,2025-08-17,8,Aug,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Voltage Fluctuation Stop,4.29,1
+595,2025-08-17,8,Aug,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Engine Overheating,4.17,1
+596,2025-08-18,8,Aug,Pit South,Shift C,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Safety Audit Stop,1.66,0
+597,2025-08-18,8,Aug,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Weather Delay,Pit Waterlogging,3.69,1
+598,2025-08-18,8,Aug,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,1.02,1
+599,2025-08-19,8,Aug,Pit South,Shift B,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Safety Audit Stop,2.49,0
+600,2025-08-19,8,Aug,Pit South,Shift C,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,1.94,1
+601,2025-08-19,8,Aug,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,4.48,1
+602,2025-08-20,8,Aug,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,3.76,1
+603,2025-08-20,8,Aug,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Power Failure,Voltage Fluctuation Stop,3.68,1
+604,2025-08-20,8,Aug,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,4.37,1
+605,2025-08-21,8,Aug,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,4.02,1
+606,2025-08-21,8,Aug,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Operational Delay,Haul Road Congestion,1.47,1
+607,2025-08-21,8,Aug,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Transformer Trip,4.3,1
+608,2025-08-22,8,Aug,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,1.02,1
+609,2025-08-22,8,Aug,Pit North,Shift A,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,1.87,1
+610,2025-08-22,8,Aug,Pit North,Shift B,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Preventive Lubrication,3.27,0
+611,2025-08-22,8,Aug,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Voltage Fluctuation Stop,1.73,1
+612,2025-08-23,8,Aug,Pit South,Shift B,EQ-EXC-02,Excavator,Scheduled Maintenance,Safety Audit Stop,1.51,0
+613,2025-08-23,8,Aug,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Gearbox Bearing Failure,3.76,1
+614,2025-08-23,8,Aug,Pit South,Shift A,EQ-DMP-02,Dump Truck,Power Failure,Feeder Cable Fault,2.72,1
+615,2025-08-23,8,Aug,Pit South,Shift C,EQ-EXC-02,Excavator,Scheduled Maintenance,Safety Audit Stop,2.26,0
+616,2025-08-24,8,Aug,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Scheduled Filter Change,3.45,0
+617,2025-08-24,8,Aug,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Preventive Lubrication,1.88,0
+618,2025-08-24,8,Aug,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Heavy Rain Haul Stop,2.09,1
+619,2025-08-25,8,Aug,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,1.1,0
+620,2025-08-25,8,Aug,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Weather Delay,Pit Waterlogging,3.24,1
+621,2025-08-25,8,Aug,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Scheduled Filter Change,2.23,0
+622,2025-08-26,8,Aug,Pit South,Shift A,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,2.63,1
+623,2025-08-26,8,Aug,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Grid Substation Trip,2.86,1
+624,2025-08-26,8,Aug,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Scheduled Filter Change,3.26,0
+625,2025-08-26,8,Aug,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Gearbox Bearing Failure,3.96,1
+626,2025-08-27,8,Aug,Pit South,Shift B,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,1.89,1
+627,2025-08-27,8,Aug,Pit South,Shift A,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,3.25,1
+628,2025-08-27,8,Aug,Pit North,Shift A,EQ-DMP-01,Dump Truck,Power Failure,Feeder Cable Fault,5.39,1
+629,2025-08-28,8,Aug,Pit South,Shift A,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,1.9,1
+630,2025-08-28,8,Aug,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Pit Waterlogging,4.87,1
+631,2025-08-28,8,Aug,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Heavy Rain Haul Stop,2.08,1
+632,2025-08-28,8,Aug,Pit South,Shift A,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,0.78,1
+633,2025-08-29,8,Aug,Pit North,Shift A,EQ-DMP-01,Dump Truck,Weather Delay,Heavy Rain Haul Stop,3.11,1
+634,2025-08-29,8,Aug,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Weather Delay,Pit Waterlogging,3.94,1
+635,2025-08-29,8,Aug,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,3.5,1
+636,2025-08-29,8,Aug,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Engine Overheating,3.34,1
+637,2025-08-30,8,Aug,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Power Failure,Transformer Trip,3.18,1
+638,2025-08-30,8,Aug,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,3.16,1
+639,2025-08-30,8,Aug,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Power Failure,Transformer Trip,2.21,1
+640,2025-08-31,8,Aug,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Power Failure,Feeder Cable Fault,2.81,1
+641,2025-08-31,8,Aug,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Weather Delay,Lightning Safety Halt,3.84,1
+642,2025-08-31,8,Aug,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Safety Audit Stop,1.39,0
+643,2025-08-31,8,Aug,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,3.67,1
+644,2025-09-01,9,Sep,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,4.05,1
+645,2025-09-01,9,Sep,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Pit Waterlogging,4.92,1
+646,2025-09-01,9,Sep,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Power Failure,Feeder Cable Fault,1.93,1
+647,2025-09-01,9,Sep,Pit North,Shift A,EQ-DMP-01,Dump Truck,Operational Delay,Shift Handover Delay,1.47,1
+648,2025-09-02,9,Sep,Pit North,Shift A,EQ-EXC-01,Excavator,Weather Delay,Lightning Safety Halt,3.25,1
+649,2025-09-02,9,Sep,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,4.02,1
+650,2025-09-02,9,Sep,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,4.59,1
+651,2025-09-02,9,Sep,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,2.84,0
+652,2025-09-03,9,Sep,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Weather Delay,Lightning Safety Halt,2.41,1
+653,2025-09-03,9,Sep,Pit North,Shift B,EQ-DMP-01,Dump Truck,Weather Delay,Pit Waterlogging,1.48,1
+654,2025-09-03,9,Sep,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Hydraulic Hose Rupture,3.99,1
+655,2025-09-03,9,Sep,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Transformer Trip,1.06,1
+656,2025-09-04,9,Sep,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Engine Overheating,1.24,1
+657,2025-09-04,9,Sep,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,2,1
+658,2025-09-04,9,Sep,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Operational Delay,Haul Road Congestion,1.73,1
+659,2025-09-05,9,Sep,Pit South,Shift A,EQ-EXC-02,Excavator,Power Failure,Grid Substation Trip,2.73,1
+660,2025-09-05,9,Sep,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Weather Delay,Pit Waterlogging,2.73,1
+661,2025-09-05,9,Sep,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,0.82,1
+662,2025-09-06,9,Sep,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,3.32,1
+663,2025-09-06,9,Sep,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Hydraulic Hose Rupture,3.36,1
+664,2025-09-06,9,Sep,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Feeder Cable Fault,2.65,1
+665,2025-09-06,9,Sep,Pit South,Shift A,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,4.85,1
+666,2025-09-07,9,Sep,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Gearbox Bearing Failure,6.85,1
+667,2025-09-07,9,Sep,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Weather Delay,Heavy Rain Haul Stop,2.56,1
+668,2025-09-07,9,Sep,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Safety Audit Stop,3.8,0
+669,2025-09-08,9,Sep,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Weather Delay,Pit Waterlogging,4.06,1
+670,2025-09-08,9,Sep,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Weather Delay,Lightning Safety Halt,1.74,1
+671,2025-09-08,9,Sep,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Pit Waterlogging,2.6,1
+672,2025-09-09,9,Sep,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Scheduled Filter Change,2.14,0
+673,2025-09-09,9,Sep,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Belt Tension Inspection,2.58,0
+674,2025-09-09,9,Sep,Pit South,Shift B,EQ-EXC-02,Excavator,Mechanical Breakdown,Engine Overheating,2.21,1
+675,2025-09-09,9,Sep,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Weather Delay,Lightning Safety Halt,2.47,1
+676,2025-09-10,9,Sep,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Operational Delay,Material Stockpile Wait,2.12,1
+677,2025-09-10,9,Sep,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Gearbox Bearing Failure,3.31,1
+678,2025-09-10,9,Sep,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,3.83,0
+679,2025-09-11,9,Sep,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Crusher Liner Jam,3.37,1
+680,2025-09-11,9,Sep,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,5.03,1
+681,2025-09-11,9,Sep,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,2.74,1
+682,2025-09-12,9,Sep,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Hydraulic Hose Rupture,2.56,1
+683,2025-09-12,9,Sep,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Lightning Safety Halt,2.03,1
+684,2025-09-12,9,Sep,Pit North,Shift C,EQ-EXC-01,Excavator,Operational Delay,Haul Road Congestion,0.87,1
+685,2025-09-13,9,Sep,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,2.56,1
+686,2025-09-13,9,Sep,Pit North,Shift A,EQ-EXC-01,Excavator,Weather Delay,Lightning Safety Halt,4.05,1
+687,2025-09-13,9,Sep,Pit South,Shift B,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,1.09,0
+688,2025-09-13,9,Sep,Pit North,Shift B,EQ-EXC-01,Excavator,Scheduled Maintenance,Preventive Lubrication,2.54,0
+689,2025-09-14,9,Sep,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,2.41,1
+690,2025-09-14,9,Sep,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,2.54,1
+691,2025-09-14,9,Sep,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Pit Waterlogging,1.62,1
+692,2025-09-15,9,Sep,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Safety Audit Stop,3.91,0
+693,2025-09-15,9,Sep,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Power Failure,Transformer Trip,2.07,1
+694,2025-09-15,9,Sep,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Crusher Liner Jam,0.5,1
+695,2025-09-16,9,Sep,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Scheduled Filter Change,3.57,0
+696,2025-09-16,9,Sep,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,1.01,1
+697,2025-09-16,9,Sep,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Crusher Liner Jam,1.38,1
+698,2025-09-16,9,Sep,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Lightning Safety Halt,2.73,1
+699,2025-09-17,9,Sep,Pit North,Shift A,EQ-EXC-01,Excavator,Weather Delay,Heavy Rain Haul Stop,3.36,1
+700,2025-09-17,9,Sep,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Pit Waterlogging,4.53,1
+701,2025-09-17,9,Sep,Pit North,Shift B,EQ-EXC-01,Excavator,Weather Delay,Pit Waterlogging,3.19,1
+702,2025-09-18,9,Sep,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Safety Audit Stop,3.21,0
+703,2025-09-18,9,Sep,Pit South,Shift C,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,4.21,1
+704,2025-09-18,9,Sep,Pit North,Shift C,EQ-DMP-01,Dump Truck,Operational Delay,Material Stockpile Wait,2.34,1
+705,2025-09-19,9,Sep,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Weather Delay,Lightning Safety Halt,3.9,1
+706,2025-09-19,9,Sep,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,1.95,1
+707,2025-09-19,9,Sep,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Hydraulic Hose Rupture,5.3,1
+708,2025-09-20,9,Sep,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,2.09,1
+709,2025-09-20,9,Sep,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Power Failure,Feeder Cable Fault,3.26,1
+710,2025-09-20,9,Sep,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Lightning Safety Halt,3.2,1
+711,2025-09-21,9,Sep,Pit North,Shift A,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,3.45,1
+712,2025-09-21,9,Sep,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Pit Waterlogging,1.76,1
+713,2025-09-21,9,Sep,Pit South,Shift A,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,5.02,1
+714,2025-09-22,9,Sep,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Voltage Fluctuation Stop,4.3,1
+715,2025-09-22,9,Sep,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Lightning Safety Halt,5.33,1
+716,2025-09-22,9,Sep,Pit North,Shift B,EQ-DMP-01,Dump Truck,Weather Delay,Lightning Safety Halt,1.45,1
+717,2025-09-23,9,Sep,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Pit Waterlogging,2.56,1
+718,2025-09-23,9,Sep,Pit North,Shift A,EQ-DMP-01,Dump Truck,Operational Delay,Material Stockpile Wait,1.52,1
+719,2025-09-23,9,Sep,Pit South,Shift A,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Engine Overheating,3.37,1
+720,2025-09-23,9,Sep,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Weather Delay,Pit Waterlogging,2.99,1
+721,2025-09-24,9,Sep,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,4.12,1
+722,2025-09-24,9,Sep,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Hydraulic Hose Rupture,4.31,1
+723,2025-09-24,9,Sep,Pit South,Shift C,EQ-EXC-02,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,0.79,1
+724,2025-09-24,9,Sep,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,1.11,0
+725,2025-09-25,9,Sep,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Feeder Cable Fault,2.53,1
+726,2025-09-25,9,Sep,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Hydraulic Hose Rupture,2.72,1
+727,2025-09-25,9,Sep,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Safety Audit Stop,3.1,0
+728,2025-09-26,9,Sep,Pit South,Shift C,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,1.98,1
+729,2025-09-26,9,Sep,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Operational Delay,Shift Handover Delay,1.52,1
+730,2025-09-26,9,Sep,Pit North,Shift C,EQ-EXC-01,Excavator,Power Failure,Voltage Fluctuation Stop,2.91,1
+731,2025-09-27,9,Sep,Pit South,Shift C,EQ-EXC-02,Excavator,Power Failure,Transformer Trip,2.9,1
+732,2025-09-27,9,Sep,Pit North,Shift C,EQ-EXC-01,Excavator,Scheduled Maintenance,Scheduled Filter Change,2.59,0
+733,2025-09-27,9,Sep,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,3.66,0
+734,2025-09-28,9,Sep,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Grid Substation Trip,3.68,1
+735,2025-09-28,9,Sep,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Lightning Safety Halt,2.92,1
+736,2025-09-28,9,Sep,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,2.05,1
+737,2025-09-29,9,Sep,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.3,0
+738,2025-09-29,9,Sep,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Hydraulic Hose Rupture,4.53,1
+739,2025-09-29,9,Sep,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Crusher Liner Jam,4.08,1
+740,2025-09-29,9,Sep,Pit North,Shift A,EQ-EXC-01,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,1.41,1
+741,2025-09-30,9,Sep,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,1.28,0
+742,2025-09-30,9,Sep,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Power Failure,Grid Substation Trip,3.44,1
+743,2025-09-30,9,Sep,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Power Failure,Transformer Trip,2.09,1
+744,2025-10-01,10,Oct,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,1.07,1
+745,2025-10-01,10,Oct,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Operational Delay,Material Stockpile Wait,1.34,1
+746,2025-10-02,10,Oct,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,4.7,1
+747,2025-10-02,10,Oct,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,1.31,1
+748,2025-10-03,10,Oct,Pit South,Shift B,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,1.52,0
+749,2025-10-03,10,Oct,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,3.55,1
+750,2025-10-03,10,Oct,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,4.24,1
+751,2025-10-04,10,Oct,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Power Failure,Voltage Fluctuation Stop,4.75,1
+752,2025-10-04,10,Oct,Pit North,Shift B,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Preventive Lubrication,2.25,0
+753,2025-10-05,10,Oct,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Voltage Fluctuation Stop,1.98,1
+754,2025-10-05,10,Oct,Pit North,Shift A,EQ-DMP-01,Dump Truck,Power Failure,Voltage Fluctuation Stop,3.65,1
+755,2025-10-06,10,Oct,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Pit Waterlogging,2.67,1
+756,2025-10-06,10,Oct,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Transformer Trip,3.56,1
+757,2025-10-07,10,Oct,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Scheduled Filter Change,2.23,0
+758,2025-10-07,10,Oct,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Weather Delay,Lightning Safety Halt,3.1,1
+759,2025-10-08,10,Oct,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Weather Delay,Pit Waterlogging,3,1
+760,2025-10-08,10,Oct,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Operational Delay,Haul Road Congestion,1.5,1
+761,2025-10-08,10,Oct,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Grid Substation Trip,2.52,1
+762,2025-10-09,10,Oct,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Preventive Lubrication,1.13,0
+763,2025-10-09,10,Oct,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Gearbox Bearing Failure,2.58,1
+764,2025-10-10,10,Oct,Pit North,Shift A,EQ-EXC-01,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,4.12,1
+765,2025-10-10,10,Oct,Pit South,Shift A,EQ-EXC-02,Excavator,Scheduled Maintenance,Preventive Lubrication,3.24,0
+766,2025-10-10,10,Oct,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,4.46,1
+767,2025-10-11,10,Oct,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Hydraulic Hose Rupture,5,1
+768,2025-10-11,10,Oct,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,1.21,1
+769,2025-10-12,10,Oct,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,3.45,1
+770,2025-10-12,10,Oct,Pit South,Shift C,EQ-EXC-02,Excavator,Weather Delay,Pit Waterlogging,3.95,1
+771,2025-10-13,10,Oct,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Feeder Cable Fault,2.83,1
+772,2025-10-13,10,Oct,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Operational Delay,Shift Handover Delay,0.72,1
+773,2025-10-14,10,Oct,Pit North,Shift A,EQ-EXC-01,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,2.9,1
+774,2025-10-14,10,Oct,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,4.24,1
+775,2025-10-15,10,Oct,Pit South,Shift A,EQ-DMP-02,Dump Truck,Operational Delay,Shift Handover Delay,1.32,1
+776,2025-10-15,10,Oct,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Power Failure,Transformer Trip,1.37,1
+777,2025-10-15,10,Oct,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Hydraulic Hose Rupture,4.56,1
+778,2025-10-16,10,Oct,Pit North,Shift B,EQ-DMP-01,Dump Truck,Operational Delay,Haul Road Congestion,1.22,1
+779,2025-10-16,10,Oct,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Transformer Trip,4.07,1
+780,2025-10-17,10,Oct,Pit South,Shift A,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,2.78,1
+781,2025-10-17,10,Oct,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Operational Delay,Haul Road Congestion,1.39,1
+782,2025-10-18,10,Oct,Pit North,Shift B,EQ-DMP-01,Dump Truck,Operational Delay,Material Stockpile Wait,2.01,1
+783,2025-10-18,10,Oct,Pit North,Shift A,EQ-DMP-01,Dump Truck,Operational Delay,Material Stockpile Wait,1.45,1
+784,2025-10-19,10,Oct,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,4.32,1
+785,2025-10-19,10,Oct,Pit North,Shift C,EQ-EXC-01,Excavator,Mechanical Breakdown,Crusher Liner Jam,1.29,1
+786,2025-10-20,10,Oct,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,1.28,1
+787,2025-10-20,10,Oct,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,4.5,1
+788,2025-10-21,10,Oct,Pit South,Shift A,EQ-DMP-02,Dump Truck,Operational Delay,Haul Road Congestion,2.68,1
+789,2025-10-21,10,Oct,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Power Failure,Feeder Cable Fault,4.47,1
+790,2025-10-22,10,Oct,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,2.19,0
+791,2025-10-22,10,Oct,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Pit Waterlogging,2.53,1
+792,2025-10-23,10,Oct,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,1.14,1
+793,2025-10-23,10,Oct,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Voltage Fluctuation Stop,4.53,1
+794,2025-10-23,10,Oct,Pit South,Shift B,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Preventive Lubrication,1.81,0
+795,2025-10-24,10,Oct,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Feeder Cable Fault,0.83,1
+796,2025-10-24,10,Oct,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,4.34,1
+797,2025-10-24,10,Oct,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Weather Delay,Lightning Safety Halt,3.81,1
+798,2025-10-25,10,Oct,Pit South,Shift C,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,2.5,1
+799,2025-10-25,10,Oct,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Operational Delay,Shift Handover Delay,0.88,1
+800,2025-10-25,10,Oct,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,2.55,1
+801,2025-10-26,10,Oct,Pit North,Shift C,EQ-EXC-01,Excavator,Scheduled Maintenance,Belt Tension Inspection,2.87,0
+802,2025-10-26,10,Oct,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,1.59,1
+803,2025-10-27,10,Oct,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Feeder Cable Fault,3.78,1
+804,2025-10-27,10,Oct,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Belt Tension Inspection,1.49,0
+805,2025-10-27,10,Oct,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,3.2,1
+806,2025-10-28,10,Oct,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,2.85,1
+807,2025-10-28,10,Oct,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,4.03,1
+808,2025-10-29,10,Oct,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,4.35,1
+809,2025-10-29,10,Oct,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Lightning Safety Halt,2.95,1
+810,2025-10-30,10,Oct,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Voltage Fluctuation Stop,3.41,1
+811,2025-10-30,10,Oct,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Weather Delay,Lightning Safety Halt,2.51,1
+812,2025-10-30,10,Oct,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Power Failure,Grid Substation Trip,2.4,1
+813,2025-10-31,10,Oct,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Safety Audit Stop,3.03,0
+814,2025-10-31,10,Oct,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,4.92,1
+815,2025-11-01,11,Nov,Pit North,Shift A,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,3.7,1
+816,2025-11-01,11,Nov,Pit North,Shift A,EQ-EXC-01,Excavator,Power Failure,Transformer Trip,3.02,1
+817,2025-11-02,11,Nov,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Operational Delay,Material Stockpile Wait,1.22,1
+818,2025-11-02,11,Nov,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,5.51,1
+819,2025-11-02,11,Nov,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Engine Overheating,3.53,1
+820,2025-11-03,11,Nov,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Heavy Rain Haul Stop,3.9,1
+821,2025-11-03,11,Nov,Pit South,Shift B,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,2.8,0
+822,2025-11-04,11,Nov,Pit South,Shift C,EQ-DMP-02,Dump Truck,Scheduled Maintenance,Preventive Lubrication,3.04,0
+823,2025-11-04,11,Nov,Pit North,Shift A,EQ-EXC-01,Excavator,Scheduled Maintenance,Belt Tension Inspection,0.55,0
+824,2025-11-05,11,Nov,Crushing & Haulage,Shift A,EQ-DMP-03,Dump Truck,Power Failure,Feeder Cable Fault,3.75,1
+825,2025-11-05,11,Nov,Pit North,Shift A,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Gearbox Bearing Failure,5.45,1
+826,2025-11-06,11,Nov,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Belt Tension Inspection,2.73,0
+827,2025-11-06,11,Nov,Pit North,Shift B,EQ-EXC-01,Excavator,Power Failure,Feeder Cable Fault,3.68,1
+828,2025-11-07,11,Nov,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Operational Delay,Material Stockpile Wait,2.2,1
+829,2025-11-07,11,Nov,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Lightning Safety Halt,2.78,1
+830,2025-11-08,11,Nov,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Power Failure,Transformer Trip,3.08,1
+831,2025-11-08,11,Nov,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Heavy Rain Haul Stop,2.55,1
+832,2025-11-09,11,Nov,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Belt Tension Inspection,1.31,0
+833,2025-11-09,11,Nov,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Power Failure,Transformer Trip,3.66,1
+834,2025-11-10,11,Nov,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Voltage Fluctuation Stop,2.8,1
+835,2025-11-10,11,Nov,Pit South,Shift C,EQ-DMP-02,Dump Truck,Operational Delay,Haul Road Congestion,2.06,1
+836,2025-11-11,11,Nov,Pit South,Shift B,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Preventive Lubrication,1.66,0
+837,2025-11-11,11,Nov,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Grid Substation Trip,2.6,1
+838,2025-11-12,11,Nov,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Lightning Safety Halt,3.23,1
+839,2025-11-12,11,Nov,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Weather Delay,Lightning Safety Halt,1.67,1
+840,2025-11-13,11,Nov,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,3.33,1
+841,2025-11-13,11,Nov,Pit South,Shift B,EQ-DMP-02,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,2.24,1
+842,2025-11-14,11,Nov,Pit North,Shift C,EQ-EXC-01,Excavator,Power Failure,Feeder Cable Fault,3.75,1
+843,2025-11-14,11,Nov,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,1.99,0
+844,2025-11-14,11,Nov,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Power Failure,Voltage Fluctuation Stop,2.17,1
+845,2025-11-15,11,Nov,Pit North,Shift C,EQ-DMP-01,Dump Truck,Operational Delay,Shift Handover Delay,1.48,1
+846,2025-11-15,11,Nov,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Feeder Cable Fault,2.53,1
+847,2025-11-16,11,Nov,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Voltage Fluctuation Stop,2.35,1
+848,2025-11-16,11,Nov,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Power Failure,Grid Substation Trip,4.78,1
+849,2025-11-17,11,Nov,Pit North,Shift B,EQ-EXC-01,Excavator,Power Failure,Voltage Fluctuation Stop,3.34,1
+850,2025-11-17,11,Nov,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Power Failure,Feeder Cable Fault,2.53,1
+851,2025-11-17,11,Nov,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Crusher Liner Jam,5.03,1
+852,2025-11-18,11,Nov,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,0.95,1
+853,2025-11-18,11,Nov,Pit South,Shift A,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,2.84,1
+854,2025-11-18,11,Nov,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Feeder Cable Fault,2.42,1
+855,2025-11-19,11,Nov,Pit North,Shift A,EQ-EXC-01,Excavator,Scheduled Maintenance,Scheduled Filter Change,3.13,0
+856,2025-11-19,11,Nov,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Power Failure,Transformer Trip,4.47,1
+857,2025-11-20,11,Nov,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,5.57,1
+858,2025-11-20,11,Nov,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,3.8,1
+859,2025-11-20,11,Nov,Pit South,Shift A,EQ-DMP-02,Dump Truck,Weather Delay,Lightning Safety Halt,2.22,1
+860,2025-11-21,11,Nov,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,4.91,1
+861,2025-11-21,11,Nov,Pit South,Shift A,EQ-EXC-02,Excavator,Scheduled Maintenance,Scheduled Filter Change,4.22,0
+862,2025-11-22,11,Nov,Pit North,Shift C,EQ-EXC-01,Excavator,Power Failure,Feeder Cable Fault,2.94,1
+863,2025-11-22,11,Nov,Pit South,Shift A,EQ-EXC-02,Excavator,Power Failure,Voltage Fluctuation Stop,3,1
+864,2025-11-22,11,Nov,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Heavy Rain Haul Stop,4.02,1
+865,2025-11-23,11,Nov,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Pit Waterlogging,3.41,1
+866,2025-11-23,11,Nov,Pit North,Shift C,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Safety Audit Stop,2.96,0
+867,2025-11-24,11,Nov,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Weather Delay,Lightning Safety Halt,3.36,1
+868,2025-11-24,11,Nov,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Grid Substation Trip,2.06,1
+869,2025-11-25,11,Nov,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Gearbox Bearing Failure,2.67,1
+870,2025-11-25,11,Nov,Pit South,Shift B,EQ-EXC-02,Excavator,Scheduled Maintenance,Preventive Lubrication,3.02,0
+871,2025-11-26,11,Nov,Pit North,Shift C,EQ-EXC-01,Excavator,Operational Delay,Haul Road Congestion,0.5,1
+872,2025-11-26,11,Nov,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,1.33,0
+873,2025-11-26,11,Nov,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,1.66,0
+874,2025-11-27,11,Nov,Pit North,Shift B,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,2.74,0
+875,2025-11-27,11,Nov,Pit North,Shift C,EQ-DMP-01,Dump Truck,Weather Delay,Lightning Safety Halt,4.24,1
+876,2025-11-28,11,Nov,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Voltage Fluctuation Stop,1.13,1
+877,2025-11-28,11,Nov,Crushing & Haulage,Shift B,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Engine Overheating,3.02,1
+878,2025-11-29,11,Nov,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,1.1,0
+879,2025-11-29,11,Nov,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Engine Overheating,1.14,1
+880,2025-11-30,11,Nov,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Hydraulic Hose Rupture,3.93,1
+881,2025-11-30,11,Nov,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Operational Delay,Shift Handover Delay,1.34,1
+882,2025-11-30,11,Nov,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Engine Overheating,4.56,1
+883,2025-12-01,12,Dec,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,0.84,1
+884,2025-12-01,12,Dec,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,4.24,1
+885,2025-12-01,12,Dec,Pit North,Shift A,EQ-EXC-01,Excavator,Power Failure,Feeder Cable Fault,5.73,1
+886,2025-12-02,12,Dec,Pit South,Shift C,EQ-EXC-02,Excavator,Scheduled Maintenance,Belt Tension Inspection,2.93,0
+887,2025-12-02,12,Dec,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Power Failure,Voltage Fluctuation Stop,4.21,1
+888,2025-12-03,12,Dec,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Weather Delay,Heavy Rain Haul Stop,3.15,1
+889,2025-12-03,12,Dec,Pit South,Shift C,EQ-DMP-02,Dump Truck,Power Failure,Feeder Cable Fault,2.09,1
+890,2025-12-03,12,Dec,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,2.16,1
+891,2025-12-04,12,Dec,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Operational Delay,Shift Handover Delay,0.85,1
+892,2025-12-04,12,Dec,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Power Failure,Transformer Trip,2.92,1
+893,2025-12-05,12,Dec,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,1.82,1
+894,2025-12-05,12,Dec,Pit South,Shift A,EQ-EXC-02,Excavator,Mechanical Breakdown,Engine Overheating,5.28,1
+895,2025-12-06,12,Dec,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Engine Overheating,4.13,1
+896,2025-12-06,12,Dec,Pit North,Shift A,EQ-DMP-01,Dump Truck,Power Failure,Grid Substation Trip,1.97,1
+897,2025-12-07,12,Dec,Pit South,Shift A,EQ-LDR-02,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,3.56,1
+898,2025-12-07,12,Dec,Pit South,Shift A,EQ-EXC-02,Excavator,Scheduled Maintenance,Safety Audit Stop,3.97,0
+899,2025-12-07,12,Dec,Pit North,Shift B,EQ-EXC-01,Excavator,Weather Delay,Pit Waterlogging,2.03,1
+900,2025-12-08,12,Dec,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Gearbox Bearing Failure,3.23,1
+901,2025-12-08,12,Dec,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Crusher Liner Jam,5.25,1
+902,2025-12-08,12,Dec,Pit South,Shift B,EQ-DMP-02,Dump Truck,Weather Delay,Heavy Rain Haul Stop,3.17,1
+903,2025-12-09,12,Dec,Pit South,Shift B,EQ-EXC-02,Excavator,Power Failure,Grid Substation Trip,2.82,1
+904,2025-12-09,12,Dec,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Heavy Rain Haul Stop,2.52,1
+905,2025-12-09,12,Dec,Pit North,Shift B,EQ-EXC-01,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,4.48,1
+906,2025-12-10,12,Dec,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,3.45,1
+907,2025-12-10,12,Dec,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Belt Tension Inspection,2.95,0
+908,2025-12-11,12,Dec,Pit North,Shift A,EQ-DMP-01,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,2.45,0
+909,2025-12-11,12,Dec,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Voltage Fluctuation Stop,3.46,1
+910,2025-12-11,12,Dec,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Voltage Fluctuation Stop,1.27,1
+911,2025-12-12,12,Dec,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Scheduled Maintenance,Scheduled Filter Change,1.28,0
+912,2025-12-12,12,Dec,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Power Failure,Grid Substation Trip,3.29,1
+913,2025-12-13,12,Dec,Pit South,Shift A,EQ-EXC-02,Excavator,Weather Delay,Lightning Safety Halt,3.78,1
+914,2025-12-13,12,Dec,Crushing & Haulage,Shift A,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Hydraulic Hose Rupture,3.75,1
+915,2025-12-14,12,Dec,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Scheduled Filter Change,1.57,0
+916,2025-12-14,12,Dec,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Preventive Lubrication,3.55,0
+917,2025-12-14,12,Dec,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Gearbox Bearing Failure,2.01,1
+918,2025-12-15,12,Dec,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Mechanical Breakdown,Hydraulic Hose Rupture,2.51,1
+919,2025-12-15,12,Dec,Pit North,Shift B,EQ-EXC-01,Excavator,Operational Delay,Haul Road Congestion,1.51,1
+920,2025-12-15,12,Dec,Pit North,Shift B,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Engine Overheating,5.03,1
+921,2025-12-16,12,Dec,Pit North,Shift A,EQ-EXC-01,Excavator,Mechanical Breakdown,Hydraulic Hose Rupture,2.15,1
+922,2025-12-16,12,Dec,Pit North,Shift B,EQ-EXC-01,Excavator,Weather Delay,Pit Waterlogging,2.85,1
+923,2025-12-17,12,Dec,Pit North,Shift A,EQ-EXC-01,Excavator,Power Failure,Grid Substation Trip,2.35,1
+924,2025-12-17,12,Dec,Pit North,Shift A,EQ-LDR-01,Wheel Loader,Scheduled Maintenance,Belt Tension Inspection,2.69,0
+925,2025-12-18,12,Dec,Pit North,Shift C,EQ-DMP-01,Dump Truck,Mechanical Breakdown,Engine Overheating,2.98,1
+926,2025-12-18,12,Dec,Pit North,Shift A,EQ-DMP-01,Dump Truck,Weather Delay,Pit Waterlogging,5.31,1
+927,2025-12-19,12,Dec,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Operational Delay,Haul Road Congestion,1.32,1
+928,2025-12-19,12,Dec,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Safety Audit Stop,0.67,0
+929,2025-12-20,12,Dec,Pit North,Shift A,EQ-DMP-01,Dump Truck,Operational Delay,Material Stockpile Wait,0.79,1
+930,2025-12-20,12,Dec,Crushing & Haulage,Shift A,EQ-CRH-01,Primary Crusher,Operational Delay,Shift Handover Delay,1.85,1
+931,2025-12-21,12,Dec,Pit North,Shift B,EQ-DMP-01,Dump Truck,Power Failure,Voltage Fluctuation Stop,3.82,1
+932,2025-12-21,12,Dec,Pit North,Shift A,EQ-DMP-01,Dump Truck,Weather Delay,Heavy Rain Haul Stop,0.94,1
+933,2025-12-21,12,Dec,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Weather Delay,Lightning Safety Halt,4.22,1
+934,2025-12-22,12,Dec,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,5.5,1
+935,2025-12-22,12,Dec,Pit South,Shift C,EQ-DMP-02,Dump Truck,Operational Delay,Shift Handover Delay,0.54,1
+936,2025-12-23,12,Dec,Pit South,Shift C,EQ-EXC-02,Excavator,Power Failure,Transformer Trip,3.43,1
+937,2025-12-23,12,Dec,Pit North,Shift C,EQ-EXC-01,Excavator,Weather Delay,Pit Waterlogging,6,1
+938,2025-12-23,12,Dec,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Feeder Cable Fault,2.95,1
+939,2025-12-24,12,Dec,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Scheduled Maintenance,Safety Audit Stop,1.52,0
+940,2025-12-24,12,Dec,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Transformer Trip,1.34,1
+941,2025-12-25,12,Dec,Pit North,Shift C,EQ-DMP-01,Dump Truck,Power Failure,Transformer Trip,2.09,1
+942,2025-12-25,12,Dec,Crushing & Haulage,Shift B,EQ-DMP-03,Dump Truck,Scheduled Maintenance,Belt Tension Inspection,2.36,0
+943,2025-12-26,12,Dec,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Operational Delay,Shift Handover Delay,1.17,1
+944,2025-12-26,12,Dec,Pit North,Shift B,EQ-EXC-01,Excavator,Weather Delay,Lightning Safety Halt,2.54,1
+945,2025-12-27,12,Dec,Pit North,Shift C,EQ-EXC-01,Excavator,Power Failure,Feeder Cable Fault,4.54,1
+946,2025-12-27,12,Dec,Crushing & Haulage,Shift C,EQ-DMP-03,Dump Truck,Mechanical Breakdown,Hydraulic Hose Rupture,4.51,1
+947,2025-12-28,12,Dec,Crushing & Haulage,Shift C,EQ-CNV-01,Belt Conveyor,Mechanical Breakdown,Crusher Liner Jam,2.15,1
+948,2025-12-28,12,Dec,Crushing & Haulage,Shift C,EQ-CRH-01,Primary Crusher,Scheduled Maintenance,Safety Audit Stop,1.69,0
+949,2025-12-28,12,Dec,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,5.68,1
+950,2025-12-29,12,Dec,Pit North,Shift A,EQ-EXC-01,Excavator,Scheduled Maintenance,Safety Audit Stop,1.79,0
+951,2025-12-29,12,Dec,Pit North,Shift B,EQ-LDR-01,Wheel Loader,Mechanical Breakdown,Engine Overheating,3.19,1
+952,2025-12-30,12,Dec,Pit South,Shift B,EQ-EXC-02,Excavator,Weather Delay,Heavy Rain Haul Stop,2.23,1
+953,2025-12-30,12,Dec,Pit South,Shift C,EQ-LDR-02,Wheel Loader,Power Failure,Voltage Fluctuation Stop,4.56,1
+954,2025-12-30,12,Dec,Crushing & Haulage,Shift B,EQ-CRH-01,Primary Crusher,Power Failure,Feeder Cable Fault,2.32,1
+955,2025-12-31,12,Dec,Pit North,Shift C,EQ-LDR-01,Wheel Loader,Power Failure,Transformer Trip,3.39,1
+956,2025-12-31,12,Dec,Pit South,Shift B,EQ-EXC-02,Excavator,Mechanical Breakdown,Gearbox Bearing Failure,4.78,1
