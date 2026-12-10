@@ -1,0 +1,18 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xlsm
+
+# Power BI cache / local credentials
+*.pbix.bak
+.pbi/
+
+# MySQL local dumps or logs
+*.log
+*.err
+
