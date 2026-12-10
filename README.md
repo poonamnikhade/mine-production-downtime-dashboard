@@ -1,7 +1,7 @@
 # Mine Production & Equipment Downtime Analytics Dashboard
 
 > **Academic Portfolio Project | 100% Synthetic Sample Data**
-> This repository uses **clearly labelled synthetic sample data only**—no real plant, company, or Lloyds Metals data is included. All findings reported below are calculated directly from the generated CSV datasets in [`data/raw/`](data/raw/).
+> This academic portfolio project uses synthetic sample data only. It contains no real company or plant data. All findings are calculated from the generated CSV files in [](data/raw/). [`data/raw/`](data/raw/).
 
 ---
 
